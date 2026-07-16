@@ -1,0 +1,13 @@
+{
+  "client_id": "https://raw.githubusercontent.com/gady-spark/agent-demo-repo/main/cimd/scribe.json",
+  "client_name": "Scribe \u2014 Release Chronicler",
+  "redirect_uris": [
+    "http://localhost/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "scope": "openid profile email"
+}

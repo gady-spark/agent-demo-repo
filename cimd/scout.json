@@ -1,0 +1,13 @@
+{
+  "client_id": "https://raw.githubusercontent.com/gady-spark/agent-demo-repo/main/cimd/scout.json",
+  "client_name": "Scout \u2014 Recon Analyst",
+  "redirect_uris": [
+    "http://localhost/callback"
+  ],
+  "token_endpoint_auth_method": "none",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "scope": "openid profile email"
+}
